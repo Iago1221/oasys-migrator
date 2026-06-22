@@ -1,0 +1,14 @@
+{
+    "name": "oasys/migrator-backend",
+    "description": "API do migrador de planilhas OAsys",
+    "type": "project",
+    "require": {
+        "php": ">=8.3",
+        "phpoffice/phpspreadsheet": "^3.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "OAsys\\Migrator\\": "src/"
+        }
+    }
+}

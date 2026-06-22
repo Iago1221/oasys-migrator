@@ -1,4 +1,4 @@
-# OAsys Migrador
+# Oasys Migrator
 
 Sistema para migrar planilhas brutas para modelos pré-definidos (Produto, Saldo, Preços).
 

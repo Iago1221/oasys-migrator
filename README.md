@@ -2,6 +2,8 @@
 
 Sistema para migrar planilhas brutas para modelos pré-definidos (Produto, Saldo, Preços).
 
+![System Image](system.png)
+
 ## Arquitetura
 
 ![Architecture Image](architecture.svg)
